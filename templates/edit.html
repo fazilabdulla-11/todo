@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/edit/{{ data.id}}/" method="post">
+     {% csrf_token %}
+    <input type="text" name="task" placeholder="name" value="{{ data.name }}">
+    <input type="text" name="description" placeholder="description" value="{{ data.description}}">
+    <button type="submit">create</button>
+</form>
+
+</body>
+</html>

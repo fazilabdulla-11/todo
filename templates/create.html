@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/create/" method="post">
+     {% csrf_token %}
+    <input type="text" name="task" placeholder="name">
+    <input type="text" name="description" placeholder="description">
+    <button type="submit">create</button>
+</form>
+
+</body>
+</html>
